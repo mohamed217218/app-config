@@ -5735,68 +5735,14 @@
  "feedsSrc": "https://goalsat.com/",
  "comms": [
   {
-   "a": "neom",
-   "b": "kh?o?u?lood|khulood|kholood",
-   "ch": "ثمانية 2",
-   "c": "مشعل الشمري"
-  },
-  {
-   "a": "khaleej|khalij",
-   "b": "ittihad|ettihad",
-   "ch": "ثمانية 1",
-   "c": "راشد الدوسري"
-  },
-  {
-   "a": "ahli",
-   "b": "faisaly|faysali",
-   "ch": "ثمانية 2",
-   "c": "سعد يحيى"
-  },
-  {
-   "a": "nassr",
-   "b": "qadsia|qadisiy",
-   "ch": "ثمانية 1",
-   "c": "مدحت شلبي"
-  },
-  {
-   "a": "alav",
-   "b": "espanyol",
-   "ch": "beIN SPORTS 3",
-   "c": "عبدالله الغامدي"
-  },
-  {
-   "a": "bologna",
-   "b": "roma",
-   "ch": "stc tv",
-   "c": "عيسى الحربي"
-  },
-  {
-   "a": "toulouse",
-   "b": "paris",
-   "ch": "beIN SPORTS 1",
-   "c": "حسن العيدروس"
-  },
-  {
-   "a": "bayern",
-   "b": "paderborn",
-   "ch": "MBC شاهد رياضة",
-   "c": "محمد حسين"
-  },
-  {
-   "a": "alger",
-   "b": "zamalek",
+   "a": "ahly",
+   "b": "asko",
    "ch": "beIN SPORTS 2",
-   "c": "خليل البلوشي"
-  },
-  {
-   "a": "durban",
-   "b": "azam",
-   "ch": "beIN Sports 2",
-   "c": "نوفل باشي"
+   "c": "علي محمد علي"
   }
  ],
- "commDate": "2026-12-04",
- "commSrc": "https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-4-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt39fb600f81d23e67",
+ "commDate": "2026-12-06",
+ "commSrc": "https://www.beinsports.com/en-mena/football/caf-confederation-cup/asko-de-kara-vs-al-ahly-2026-12-04",
  "latestVersionCode": 33,
  "updateUrl": "https://github.com/mohamed217218/app-config/releases/download/v4.2/1-matches-today-4.2.apk",
  "message": "الإصدار 4.2 متاح: مباريات المنتخبات، إصلاح شكل القنوات، وتحديثات من غير تثبيت نسخة جديدة."
