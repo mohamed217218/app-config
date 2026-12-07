@@ -207,5388 +207,6 @@
  },
  "feeds": [
   {
-   "h": "Sydney FC",
-   "a": "Melbourne Victory",
-   "e": [
-    {
-     "ch": "Sportdigital FUSSBALL HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1L",
-       "pos": "19.2E",
-       "fr": "11.186",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "TNT Sports 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.597",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.582",
-       "pol": "H",
-       "sr": "23000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Erzurumspor",
-   "a": "Kocaelispor",
-   "e": [
-    {
-     "ch": "beIN Sports Türkiye 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.676",
-       "pol": "V",
-       "sr": "24444",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "11.637",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Niki Volou",
-   "a": "Marko",
-   "e": [
-    {
-     "ch": "ERT 2 Sport Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.169",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.223",
-       "pol": "H",
-       "sr": "13381",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.242",
-       "pol": "H",
-       "sr": "13381",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "11.938",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Shamakhi",
-   "a": "Kapaz",
-   "e": [
-    {
-     "ch": "CBC Sport HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "AzerSpace 1",
-       "pos": "46.0E",
-       "fr": "11.175",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Kayserispor",
-   "a": "Bodrumspor",
-   "e": [
-    {
-     "ch": "TRT Spor Türkiye HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.054",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.096",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Turksat 4A",
-       "pos": "42.0E",
-       "fr": "11.794",
-       "pol": "R",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports Türkiye Max 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.676",
-       "pol": "V",
-       "sr": "24444",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "11.513",
-       "pol": "H",
-       "sr": "29900",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Batman Petrolspor",
-   "a": "Keçiörengücü",
-   "e": [
-    {
-     "ch": "TRT Kurdi HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.096",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Turksat 5B",
-       "pos": "42.0E",
-       "fr": "11.054",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "10.804",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 7 West A",
-       "pos": "7.0W",
-       "fr": "10.873",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "7/8"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports Türkiye Max 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.180",
-       "pol": "H",
-       "sr": "29750",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "10.928",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Arda",
-   "a": "Dunav Ruse",
-   "e": [
-    {
-     "ch": "Diema Sport HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "BulgariaSat 1",
-       "pos": "1.9E",
-       "fr": "12.418",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.271",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.565",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.137",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "AzerSpace 2",
-       "pos": "45.0E",
-       "fr": "12.520",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Belenenses",
-   "a": "Louletano",
-   "e": [
-    {
-     "ch": "Canal 11 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.437",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Portimonense",
-   "a": "Felgueiras",
-   "e": [
-    {
-     "ch": "Sport TV1 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.246",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Arsimi",
-   "a": "Struga",
-   "e": [
-    {
-     "ch": "Arena M3 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Heerenveen",
-   "a": "Cambuur-Leeuwarden",
-   "e": [
-    {
-     "ch": "ESPN 1 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.739",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Go3 Sport 2 Baltic HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 4A",
-       "pos": "5.0E",
-       "fr": "11.958",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "SuperSport ESPN HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Intelsat 20",
-       "pos": "68.5E",
-       "fr": "10.970",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Intelsat 36",
-       "pos": "68.5E",
-       "fr": "11.728",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Radomiak Radom",
-   "a": "Raków Czestochowa",
-   "e": [
-    {
-     "ch": "Arena Sport 3 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 3 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 4 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "Canal+ 360 Polska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "11.411",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Genoa",
-   "a": "Torino",
-   "e": [
-    {
-     "ch": "Megogo Sport Ukraine HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.285",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Astra 4A",
-       "pos": "5.0E",
-       "fr": "12.073",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Persiana Sport HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 2 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.429",
-       "pol": "V",
-       "sr": "28330",
-       "fec": "3/5"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.480",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Fakel Voronezh",
-   "a": "Rostov",
-   "e": [
-    {
-     "ch": "Arena Sport 2 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 5 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "MATCH! Premier HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.785",
-       "pol": "R",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.823",
-       "pol": "R",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.919",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Express AMU1",
-       "pos": "36.1E",
-       "fr": "12.303",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Express AT2",
-       "pos": "56.0E",
-       "fr": "12.034",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.720",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "ABS 2A",
-       "pos": "75.0E",
-       "fr": "12.100",
-       "pol": "V",
-       "sr": "45000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Horizons 2",
-       "pos": "84.8E",
-       "fr": "11.720",
-       "pol": "H",
-       "sr": "28800",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Q Sport International HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.720",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "12.657",
-       "pol": "V",
-       "sr": "45000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Burnley",
-   "a": "Preston N.E.",
-   "e": [
-    {
-     "ch": "Arena Premium 5 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.304",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 2 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.595",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports France 4 HD max",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29700",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 5 West A",
-       "pos": "5.0W",
-       "fr": "11.471",
-       "pol": "V",
-       "sr": "29950",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Radnicki 1923",
-   "a": "Partizan Belgrade",
-   "e": [
-    {
-     "ch": "Arena M2 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 1 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 9 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.678",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Sloga Doboj",
-   "a": "FK Sarajevo",
-   "e": [
-    {
-     "ch": "Arena Sport 7 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.595",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Bashkimi",
-   "a": "Shkëndija",
-   "e": [
-    {
-     "ch": "Arena M1 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Salisbury",
-   "a": "Blackpool",
-   "e": [
-    {
-     "ch": "BBC Two HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "11.526",
-       "pol": "H",
-       "sr": "29700",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Astra 2E",
-       "pos": "28.2E",
-       "fr": "10.803",
-       "pol": "H",
-       "sr": "23000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 5 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.678",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sport 1 Czech HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.843",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.766",
-       "pol": "V",
-       "sr": "28000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.094",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "4/5"
-      },
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.876",
-       "pol": "H",
-       "sr": "29900",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "11.931",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "TNT Sports 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.597",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.582",
-       "pol": "H",
-       "sr": "23000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Darmstadt 98",
-   "a": "Braunschweig",
-   "e": [
-    {
-     "ch": "Sky Sport Bundesliga 4 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1N",
-       "pos": "19.2E",
-       "fr": "12.032",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "9/10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "St Pauli",
-   "a": "Heidenheim",
-   "e": [
-    {
-     "ch": "Arena Sport 6 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.817",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 3 Cyprus HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 3 Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Sky Sport Bundesliga 3 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1N",
-       "pos": "19.2E",
-       "fr": "12.304",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "9/10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Wolfsburg",
-   "a": "Magdeburg",
-   "e": [
-    {
-     "ch": "Arena 4 Hungary HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 5",
-       "pos": "0.8W",
-       "fr": "12.265",
-       "pol": "V",
-       "sr": "28000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.804",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 7 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.817",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports 3 HD (Astro)",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "10.732",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports France 5 HD max",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29700",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 5 West A",
-       "pos": "5.0W",
-       "fr": "11.471",
-       "pol": "V",
-       "sr": "29950",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "UTA Arad",
-   "a": "Voluntari",
-   "e": [
-    {
-     "ch": "Arena Sport 10 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.637",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 4 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Digi Sport 1 Romania HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Thor 5",
-       "pos": "0.8W",
-       "fr": "11.862",
-       "pol": "H",
-       "sr": "28000",
-       "fec": "7/8"
-      }
-     ]
-    },
-    {
-     "ch": "Prima Sport RO 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.900",
-       "pol": "H",
-       "sr": "28000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.524",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.290",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "AEL Larissa",
-   "a": "Panionios",
-   "e": [
-    {
-     "ch": "ERT 2 Sport Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.169",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.223",
-       "pol": "H",
-       "sr": "13381",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.242",
-       "pol": "H",
-       "sr": "13381",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "11.938",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Osasuna",
-   "a": "Elche",
-   "e": [
-    {
-     "ch": "Persiana Sports 3 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "11.420",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 3 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "10.721",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.422",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports 2 HD (Astro)",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "10.732",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Besiktas",
-   "a": "Samsunspor",
-   "e": [
-    {
-     "ch": "Arena Sport 9 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports France 3 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29700",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 5 West A",
-       "pos": "5.0W",
-       "fr": "12.564",
-       "pol": "V",
-       "sr": "29950",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports MENA 6 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports Türkiye 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.180",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "10.928",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "10.887",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Gençlerbirligi",
-   "a": "Eyüpspor",
-   "e": [
-    {
-     "ch": "beIN Sports Türkiye 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.676",
-       "pol": "V",
-       "sr": "24444",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "11.637",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Midtjylland",
-   "a": "Silkeborg",
-   "e": [
-    {
-     "ch": "ONE2 Sport Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "TV2 Sport Dansk HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "10.716",
-       "pol": "H",
-       "sr": "25000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Thor 6",
-       "pos": "5.0E",
-       "fr": "11.305",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Nordsjælland",
-   "a": "Lyngby",
-   "e": [
-    {
-     "ch": "TV3 Sport Dansk HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "10.809",
-       "pol": "H",
-       "sr": "25000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Thor 6",
-       "pos": "5.0E",
-       "fr": "11.345",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Kalamata",
-   "a": "Levadiakos",
-   "e": [
-    {
-     "ch": "Nova Sports 2 Cyprus HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.130",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 2 Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.130",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Mornar",
-   "a": "Decic Tuzi",
-   "e": [
-    {
-     "ch": "Arena Sport 10 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Muglaspor",
-   "a": "Antalyaspor",
-   "e": [
-    {
-     "ch": "TRT Spor Türkiye HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.054",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.096",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Turksat 4A",
-       "pos": "42.0E",
-       "fr": "11.794",
-       "pol": "R",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports Türkiye Max 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.676",
-       "pol": "V",
-       "sr": "24444",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "11.513",
-       "pol": "H",
-       "sr": "29900",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Black Bulls",
-   "a": "USM Alger",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.013",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Celta Vigo II",
-   "a": "Mallorca",
-   "e": [
-    {
-     "ch": "LaLiga Hypermotion HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.758",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.936",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga TV Bar 2",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1L",
-       "pos": "19.2E",
-       "fr": "11.038",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Lokomotiv Plovdiv",
-   "a": "Levski Sofia",
-   "e": [
-    {
-     "ch": "Diema Sport HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "BulgariaSat 1",
-       "pos": "1.9E",
-       "fr": "12.418",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.271",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.565",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.137",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "AzerSpace 2",
-       "pos": "45.0E",
-       "fr": "12.520",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Ajax",
-   "a": "Utrecht",
-   "e": [
-    {
-     "ch": "Arena Sport 2 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 2 Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.130",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Polsat Sport Premium 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "11.117",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Sport 4 Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Go Ahead Eagles",
-   "a": "Twente",
-   "e": [
-    {
-     "ch": "Arena Sport 3 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "ESPN 1 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.739",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 5 Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "TS Galaxy",
-   "a": "Richards Bay",
-   "e": [
-    {
-     "ch": "SuperSport Kickoff HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Intelsat 20",
-       "pos": "68.5E",
-       "fr": "11.514",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Intelsat 20",
-       "pos": "68.5E",
-       "fr": "11.594",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "SuperSport PSL HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Intelsat 20",
-       "pos": "68.5E",
-       "fr": "11.594",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Intelsat 20",
-       "pos": "68.5E",
-       "fr": "11.170",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Wolfsberger AC",
-   "a": "Austria Lustenau",
-   "e": [
-    {
-     "ch": "Sky Sport 1 Austria HD [s/cast]",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1N",
-       "pos": "19.2E",
-       "fr": "12.032",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "9/10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Ried",
-   "a": "WSG Tirol",
-   "e": [
-    {
-     "ch": "Sky Sport 1 Austria HD [s/cast]",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1N",
-       "pos": "19.2E",
-       "fr": "12.032",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "9/10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Ruch Chorzów",
-   "a": "Puszcza Niepolomice",
-   "e": [
-    {
-     "ch": "TVP Polonia HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "11.075",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "FC Eindhoven",
-   "a": "Roda JC",
-   "e": [
-    {
-     "ch": "ESPN 4 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.739",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Heracles Almelo",
-   "a": "Emmen",
-   "e": [
-    {
-     "ch": "ESPN 2 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Pogon Szczecin",
-   "a": "Górnik Zabrze",
-   "e": [
-    {
-     "ch": "Arena Sport 6 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.595",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Canal+ Sport 3 Polska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "10.892",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "TVP Sport Polska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "10.834",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Newcastle United",
-   "a": "Sunderland",
-   "e": [
-    {
-     "ch": "Arena M1 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 1 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 1 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.678",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Everton",
-   "a": "Fulham",
-   "e": [
-    {
-     "ch": "Arena M2 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 2 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.429",
-       "pol": "V",
-       "sr": "28330",
-       "fec": "3/5"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.480",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 2 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 4 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Lazio",
-   "a": "Atalanta",
-   "e": [
-    {
-     "ch": "Arena Premium 5 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.304",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 2 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.595",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "Astro Football HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "10.932",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Troyes",
-   "a": "Lyon",
-   "e": [
-    {
-     "ch": "Megogo Sport Ukraine HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.285",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Astra 4A",
-       "pos": "5.0E",
-       "fr": "12.073",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "5 PLUS Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 1x2 Srbija",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 3 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.512",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Spartak Moscow",
-   "a": "Dynamo Moscow",
-   "e": [
-    {
-     "ch": "Arena Sport 5 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "MATCH! Premier HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.785",
-       "pol": "R",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.823",
-       "pol": "R",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.919",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Express AMU1",
-       "pos": "36.1E",
-       "fr": "12.303",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Express AT2",
-       "pos": "56.0E",
-       "fr": "12.034",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.720",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "ABS 2A",
-       "pos": "75.0E",
-       "fr": "12.100",
-       "pol": "V",
-       "sr": "45000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Horizons 2",
-       "pos": "84.8E",
-       "fr": "11.720",
-       "pol": "H",
-       "sr": "28800",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Q Sport International HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.720",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "12.657",
-       "pol": "V",
-       "sr": "45000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Varaždin",
-   "a": "Gorica",
-   "e": [
-    {
-     "ch": "Arena Sport 3 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "MAX Sport 1 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.512",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Asteras Tripolis",
-   "a": "Kifisia",
-   "e": [
-    {
-     "ch": "Nova Sports 1 League HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.938",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "12.169",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Borac Banja Luka",
-   "a": "Siroki Brijeg",
-   "e": [
-    {
-     "ch": "Arena Sport 10 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 7 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.595",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Macva Sabac",
-   "a": "Radnik Surdulica",
-   "e": [
-    {
-     "ch": "Arena Sport 1 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.460",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 9 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.678",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Mladost Lucani",
-   "a": "Zemun",
-   "e": [
-    {
-     "ch": "Arena Sport 4 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Vizela",
-   "a": "Farense",
-   "e": [
-    {
-     "ch": "Sport TV+ Portugal",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.476",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Sumqayit",
-   "a": "Turan",
-   "e": [
-    {
-     "ch": "CBC Sport HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "AzerSpace 1",
-       "pos": "46.0E",
-       "fr": "11.175",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Schalke 04",
-   "a": "Borussia Dortmund",
-   "e": [
-    {
-     "ch": "Idman TV HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "AzerSpace 1",
-       "pos": "46.0E",
-       "fr": "11.175",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "Persiana Sport HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena 4 Hungary HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 5",
-       "pos": "0.8W",
-       "fr": "12.265",
-       "pol": "V",
-       "sr": "28000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.804",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 4 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Fylde",
-   "a": "Luton Town",
-   "e": [
-    {
-     "ch": "Arena Sport 5 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.678",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sport 2 Czech HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "12.380",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.094",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "4/5"
-      },
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.973",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "11.811",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "TNT Sports 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 10B",
-       "pos": "10.0E",
-       "fr": "11.222",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.612",
-       "pol": "H",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.582",
-       "pol": "H",
-       "sr": "23000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "SES 6",
-       "pos": "40.5W",
-       "fr": "4.132",
-       "pol": "R",
-       "sr": "22500",
-       "fec": "3/5"
-      },
-      {
-       "sat": "NSS 12",
-       "pos": "57.0E",
-       "fr": "3.775",
-       "pol": "L",
-       "sr": "09583",
-       "fec": "2/3"
-      },
-      {
-       "sat": "NSS 12",
-       "pos": "57.0E",
-       "fr": "3.798",
-       "pol": "R",
-       "sr": "19167",
-       "fec": "3/5"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Leça",
-   "a": "Vitória Guimarães II",
-   "e": [
-    {
-     "ch": "Canal 11 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.437",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Brøndby",
-   "a": "OB Odense",
-   "e": [
-    {
-     "ch": "ONE2 Sport Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "TV2 Sport X Dansk HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "10.716",
-       "pol": "H",
-       "sr": "25000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Botosani",
-   "a": "Universitatea Cluj",
-   "e": [
-    {
-     "ch": "Arena Sport 10 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.637",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Digi Sport 1 Romania HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Thor 5",
-       "pos": "0.8W",
-       "fr": "11.862",
-       "pol": "H",
-       "sr": "28000",
-       "fec": "7/8"
-      }
-     ]
-    },
-    {
-     "ch": "Prima Sport RO 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.900",
-       "pol": "H",
-       "sr": "28000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.524",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.290",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Athletic Bilbao",
-   "a": "Real Madrid",
-   "e": [
-    {
-     "ch": "IRIB TV3 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "11.900",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "11.881",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "12.303",
-       "pol": "H",
-       "sr": "32000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "12.265",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Intelsat 39",
-       "pos": "62.0E",
-       "fr": "11.555",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Persiana Sports 2 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena M3 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Castellón",
-   "a": "Almería",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 4 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga Hypermotion HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.758",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.936",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga TV Bar 2",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1L",
-       "pos": "19.2E",
-       "fr": "11.038",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "ST Sports Life",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "5.0E",
-       "fr": "12.418",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 5 West A",
-       "pos": "5.0W",
-       "fr": "4.171",
-       "pol": "R",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "4.172",
-       "pol": "R",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Crewe Alexandra",
-   "a": "Plymouth Argyle",
-   "e": [
-    {
-     "ch": "Arena Sport 8 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "TNT Sports 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.597",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.582",
-       "pol": "H",
-       "sr": "23000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Estrela Amadora",
-   "a": "Gil Vicente",
-   "e": [
-    {
-     "ch": "Sport TV1 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.246",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Rio Ave",
-   "a": "Casa Pia",
-   "e": [
-    {
-     "ch": "Sport TV2 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.246",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Panathinaikos",
-   "a": "Aris Thessaloniki",
-   "e": [
-    {
-     "ch": "Arena Sport 2 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "SKAI Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 3B",
-       "pos": "3.1E",
-       "fr": "12.414",
-       "pol": "H",
-       "sr": "11568",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.338",
-       "pol": "H",
-       "sr": "11568",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "12.207",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "SportKlub 3 Slovenija",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.231",
-       "pol": "V",
-       "sr": "42000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "SuperSport 5 Albania HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "29950",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "ADO Den Haag",
-   "a": "Excelsior",
-   "e": [
-    {
-     "ch": "ESPN 2 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Spartak Varna",
-   "a": "Botev Plovdiv",
-   "e": [
-    {
-     "ch": "Diema Sport HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "BulgariaSat 1",
-       "pos": "1.9E",
-       "fr": "12.418",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.271",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.565",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.137",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "AzerSpace 2",
-       "pos": "45.0E",
-       "fr": "12.520",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "NAC Breda",
-   "a": "Volendam",
-   "e": [
-    {
-     "ch": "ESPN 1 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.739",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Den Bosch",
-   "a": "Ajax Youths",
-   "e": [
-    {
-     "ch": "ESPN 4 Nederland HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "11.739",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Trabzonspor",
-   "a": "Corum FK",
-   "e": [
-    {
-     "ch": "Arena Sport 8 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports France 5 HD max",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29700",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 5 West A",
-       "pos": "5.0W",
-       "fr": "11.471",
-       "pol": "V",
-       "sr": "29950",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports MENA 4 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "OFI Crete",
-   "a": "Iraklis 1908",
-   "e": [
-    {
-     "ch": "Magenta Hellas Sport 1 League",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "12.207",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Sturm Graz",
-   "a": "Austria Vienna",
-   "e": [
-    {
-     "ch": "Sky Sport 1 Austria HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1N",
-       "pos": "19.2E",
-       "fr": "12.032",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "9/10"
-      }
-     ]
-    },
-    {
-     "ch": "Tivibu Spor 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 4A",
-       "pos": "42.0E",
-       "fr": "11.880",
-       "pol": "H",
-       "sr": "20000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Vojvodina",
-   "a": "Novi Pazar",
-   "e": [
-    {
-     "ch": "Arena Premium 5 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.304",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Horoya",
-   "a": "Pyramids",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 6 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Bursaspor",
-   "a": "Boluspor",
-   "e": [
-    {
-     "ch": "TRT Spor Türkiye HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.054",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.096",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Turksat 4A",
-       "pos": "42.0E",
-       "fr": "11.794",
-       "pol": "R",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports Türkiye 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Turksat 3A",
-       "pos": "42.0E",
-       "fr": "11.676",
-       "pol": "V",
-       "sr": "24444",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 7C",
-       "pos": "7.0E",
-       "fr": "11.637",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "ASKO de Kara",
-   "a": "Al Ahly",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.013",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Real Bamako",
-   "a": "CS Sfaxien",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 8 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Colombe",
-   "a": "Simba",
-   "e": [
-    {
-     "ch": "beIN Sports MENA Xtra 3 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Wiliete",
-   "a": "Petro de Luanda",
-   "e": [
-    {
-     "ch": "beIN Sports MENA Xtra 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.850",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "12.604",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Rennes",
-   "a": "Brest",
-   "e": [
-    {
-     "ch": "Arena Sport 1x2 Srbija",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 4 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 4 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports MENA 5 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.013",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Tottenham Hotspur",
-   "a": "Arsenal",
-   "e": [
-    {
-     "ch": "Idman TV HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "AzerSpace 1",
-       "pos": "46.0E",
-       "fr": "11.175",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "IRIB Varzesh HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "11.881",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Intelsat 39",
-       "pos": "62.0E",
-       "fr": "11.555",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Persiana Sport HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena M1 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Elversberg",
-   "a": "Stuttgart",
-   "e": [
-    {
-     "ch": "Arena Sport 4 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports 3 HD (Astro)",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "10.732",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports France 6 HD max",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "11.856",
-       "pol": "V",
-       "sr": "29700",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 5 West A",
-       "pos": "5.0W",
-       "fr": "11.679",
-       "pol": "V",
-       "sr": "29950",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "DAZN 2 Bar Deutsch HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "9/0"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "FK Krasnodar",
-   "a": "Rubin Kazan'",
-   "e": [
-    {
-     "ch": "Arena Sport 6 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.817",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "MATCH! Premier HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.785",
-       "pol": "R",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.823",
-       "pol": "R",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.919",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Express AMU1",
-       "pos": "36.1E",
-       "fr": "12.303",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Express AT2",
-       "pos": "56.0E",
-       "fr": "12.034",
-       "pol": "L",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.720",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "ABS 2A",
-       "pos": "75.0E",
-       "fr": "12.100",
-       "pol": "V",
-       "sr": "45000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Horizons 2",
-       "pos": "84.8E",
-       "fr": "11.720",
-       "pol": "H",
-       "sr": "28800",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Q Sport International HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "10.720",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "KazSat 3",
-       "pos": "58.5E",
-       "fr": "12.657",
-       "pol": "V",
-       "sr": "45000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Piast Gliwice",
-   "a": "Jagiellonia",
-   "e": [
-    {
-     "ch": "Arena Sport 9 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.678",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Canal+ Polska 4K UHD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "10.719",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Canal+ Premium Polska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "11.278",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Canal+ Sport 3 Polska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13G",
-       "pos": "13.0E",
-       "fr": "10.892",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Velez Mostar",
-   "a": "Zrinjski",
-   "e": [
-    {
-     "ch": "Arena Sport 7 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.595",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Juventus",
-   "a": "Udinese",
-   "e": [
-    {
-     "ch": "Persiana Sports 3 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "11.420",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 1 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.460",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 3 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.512",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Dinamo Zagreb",
-   "a": "Osijek",
-   "e": [
-    {
-     "ch": "Arena Sport 3 BiH HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.895",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "MAX Sport 1 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.512",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Horsens",
-   "a": "FC Copenhagen",
-   "e": [
-    {
-     "ch": "TV3+ Dansk HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 5",
-       "pos": "0.8W",
-       "fr": "11.403",
-       "pol": "V",
-       "sr": "25000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 4A",
-       "pos": "5.0E",
-       "fr": "11.823",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "AEL Limassol",
-   "a": "Apollon Limassol",
-   "e": [
-    {
-     "ch": "Magenta Hellas Sport 3 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.169",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "12.399",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Getafe",
-   "a": "Valencia",
-   "e": [
-    {
-     "ch": "Arena M3 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 3 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "10.721",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.422",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports 1 HD (Astro)",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "10.812",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "11.142",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Plymouth Parkway",
-   "a": "Barnet",
-   "e": [
-    {
-     "ch": "Arena Sport 8 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.554",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sport 2 Czech HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "12.380",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.094",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "4/5"
-      },
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.973",
-       "pol": "V",
-       "sr": "29900",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "11.811",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "TNT Sports 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 10B",
-       "pos": "10.0E",
-       "fr": "11.222",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.612",
-       "pol": "H",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 2G",
-       "pos": "28.2E",
-       "fr": "11.582",
-       "pol": "H",
-       "sr": "23000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "SES 6",
-       "pos": "40.5W",
-       "fr": "4.132",
-       "pol": "R",
-       "sr": "22500",
-       "fec": "3/5"
-      },
-      {
-       "sat": "NSS 12",
-       "pos": "57.0E",
-       "fr": "3.775",
-       "pol": "L",
-       "sr": "09583",
-       "fec": "2/3"
-      },
-      {
-       "sat": "NSS 12",
-       "pos": "57.0E",
-       "fr": "3.798",
-       "pol": "R",
-       "sr": "19167",
-       "fec": "3/5"
-      }
-     ]
-    },
-    {
-     "ch": "V Sport 3 Norge HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 7",
-       "pos": "0.6W",
-       "fr": "12.111",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Thor 6",
-       "pos": "5.0E",
-       "fr": "11.345",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Sporting Gijón",
-   "a": "Granada",
-   "e": [
-    {
-     "ch": "Megogo Sport Ukraine HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.285",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Astra 4A",
-       "pos": "5.0E",
-       "fr": "12.073",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "beIN Sports 2 HD (Astro)",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Measat 3b",
-       "pos": "91.5E",
-       "fr": "10.732",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga Hypermotion HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.758",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.936",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga TV Bar 2",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1L",
-       "pos": "19.2E",
-       "fr": "11.038",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Ceuta",
-   "a": "Albacete",
-   "e": [
-    {
-     "ch": "LaLiga Hypermotion 2",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1KR",
-       "pos": "19.2E",
-       "fr": "11.686",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga TV Bar 3",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.788",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "PAOK Thessaloniki",
-   "a": "Volos NFC",
-   "e": [
-    {
-     "ch": "Arena Sport 3 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3B",
-       "pos": "23.5E",
-       "fr": "11.798",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 1 League HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "11.938",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Eutelsat 9B",
-       "pos": "9.0E",
-       "fr": "12.169",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Oliveirense",
-   "a": "União Santarém",
-   "e": [
-    {
-     "ch": "Canal 11 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.437",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Estoril",
-   "a": "Vitória Guimarães",
-   "e": [
-    {
-     "ch": "Sport TV2 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.246",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Petrolul",
-   "a": "Universitatea Craiova",
-   "e": [
-    {
-     "ch": "Digi Sport 1 Romania HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.823",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Thor 5",
-       "pos": "0.8W",
-       "fr": "11.862",
-       "pol": "H",
-       "sr": "28000",
-       "fec": "7/8"
-      }
-     ]
-    },
-    {
-     "ch": "Prima Sport RO 1 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Thor 6",
-       "pos": "0.8W",
-       "fr": "11.900",
-       "pol": "H",
-       "sr": "28000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.524",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "7/8"
-      },
-      {
-       "sat": "Hellas Sat 3",
-       "pos": "39.0E",
-       "fr": "12.290",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Sportdigital FUSSBALL HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1L",
-       "pos": "19.2E",
-       "fr": "11.186",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Torreense",
-   "a": "Sporting Lisbon II",
-   "e": [
-    {
-     "ch": "Sport TV4 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.360",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Benfica II",
-   "a": "Lusitânia Lourosa",
-   "e": [
-    {
-     "ch": "Benfica TV HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.246",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Eutelsat 36C",
-       "pos": "35.9E",
-       "fr": "11.304",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Beitar Jerusalem",
-   "a": "Hapoel Be'er Sheva",
-   "e": [
-    {
-     "ch": "5 SPORT Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.140",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Nouadhibou",
-   "a": "Espérance ST",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 2 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.013",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Grêmio",
-   "a": "Palmeiras",
-   "e": [
-    {
-     "ch": "IRIB Varzesh HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "11.881",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Intelsat 39",
-       "pos": "62.0E",
-       "fr": "11.555",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Persiana Sports 3 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "11.420",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Nova Sports 2 Hellas HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hotbird 13F",
-       "pos": "13.0E",
-       "fr": "12.130",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "ONE2 Sport Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "AC Milan",
-   "a": "Parma",
-   "e": [
-    {
-     "ch": "Persiana Sport HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.762",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena M1 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 1 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.366",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.402",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Marseille",
-   "a": "Nice",
-   "e": [
-    {
-     "ch": "Megogo Sport Ukraine HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.285",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Astra 4A",
-       "pos": "5.0E",
-       "fr": "12.073",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "5 STARS Israel HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Dror 1",
-       "pos": "4.0W",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Premium 4 Srbija HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Arena Sport 3 Hrvatska HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eutelsat 16A",
-       "pos": "16.0E",
-       "fr": "11.512",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Girona",
-   "a": "Real Valladolid",
-   "e": [
-    {
-     "ch": "beIN Sports MENA 4 HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Eshail 2",
-       "pos": "25.5E",
-       "fr": "10.810",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "2/3"
-      },
-      {
-       "sat": "Eutelsat 8 West B",
-       "pos": "8.0W",
-       "fr": "11.054",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga Hypermotion 2",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1KR",
-       "pos": "19.2E",
-       "fr": "11.686",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga Hypermotion HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.758",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Astra 1M",
-       "pos": "19.2E",
-       "fr": "10.936",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "LaLiga TV Bar 2",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 1L",
-       "pos": "19.2E",
-       "fr": "11.038",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "5/6"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Atlético Madrid",
-   "a": "Real Betis",
-   "e": [
-    {
-     "ch": "Idman TV HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "AzerSpace 1",
-       "pos": "46.0E",
-       "fr": "11.175",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "5/6"
-      }
-     ]
-    },
-    {
-     "ch": "IRIB TV3 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "11.900",
-       "pol": "V",
-       "sr": "27500",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "11.881",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "5/6"
-      },
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "12.303",
-       "pol": "H",
-       "sr": "32000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Badr 5",
-       "pos": "26.0E",
-       "fr": "12.265",
-       "pol": "H",
-       "sr": "30000",
-       "fec": "3/4"
-      },
-      {
-       "sat": "Intelsat 39",
-       "pos": "62.0E",
-       "fr": "11.555",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    },
-    {
-     "ch": "Persiana Sports 2 HD",
-     "fta": true,
-     "f": [
-      {
-       "sat": "MonacoSat",
-       "pos": "52.0E",
-       "fr": "10.804",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "2/3"
-      }
-     ]
-    },
-    {
-     "ch": "Arena M3 Premium MKD HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Astra 3C",
-       "pos": "23.5E",
-       "fr": "12.246",
-       "pol": "V",
-       "sr": "30000",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Mafra",
-   "a": "Atlético CP",
-   "e": [
-    {
-     "ch": "Canal 11 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.437",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Famalicão",
-   "a": "Academico Viseu",
-   "e": [
-    {
-     "ch": "Sport TV1 Portugal HD",
-     "fta": false,
-     "f": [
-      {
-       "sat": "Hispasat 30W-5",
-       "pos": "30.0W",
-       "fr": "12.246",
-       "pol": "H",
-       "sr": "27500",
-       "fec": "3/4"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "h": "River Plate",
    "a": "Independiente",
    "e": [
@@ -5711,27 +329,2447 @@
      "fta": false,
      "f": [
       {
-       "sat": "Astra 1KR",
-       "pos": "19.2E",
-       "fr": "11.259",
-       "pol": "V",
-       "sr": "22000",
-       "fec": "2/3"
-      },
-      {
        "sat": "Astra 1L",
        "pos": "19.2E",
        "fr": "11.097",
        "pol": "V",
        "sr": "22000",
        "fec": "5/6"
+      },
+      {
+       "sat": "Astra 1KR",
+       "pos": "19.2E",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "22000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Araz",
+   "a": "Qarabagh",
+   "e": [
+    {
+     "ch": "CBC Sport HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "AzerSpace 1",
+       "pos": "46.0E",
+       "fr": "11.175",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Tikveš",
+   "a": "Sileks",
+   "e": [
+    {
+     "ch": "Arena M2 Premium MKD HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.246",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Japan U-17",
+   "a": "France U-17",
+   "e": [
+    {
+     "ch": "Al Kass 1 HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Badr 4",
+       "pos": "26.0E",
+       "fr": "12.245",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Nilesat 201",
+       "pos": "7.0W",
+       "fr": "11.919",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "La Chaine L´Équipe HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Hotbird 13G",
+       "pos": "13.0E",
+       "fr": "10.892",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "11.895",
+       "pol": "V",
+       "sr": "29700",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 5 West A",
+       "pos": "5.0W",
+       "fr": "12.648",
+       "pol": "V",
+       "sr": "29500",
+       "fec": "8/9"
+      },
+      {
+       "sat": "Eutelsat 5 West A",
+       "pos": "5.0W",
+       "fr": "11.471",
+       "pol": "V",
+       "sr": "29950",
+       "fec": "7/8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Pakhtakor",
+   "a": "Tractor Sazi",
+   "e": [
+    {
+     "ch": "Al Kass 6 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "IRIB Varzesh HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Badr 5",
+       "pos": "26.0E",
+       "fr": "11.881",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Intelsat 39",
+       "pos": "62.0E",
+       "fr": "11.555",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "Astro Arena Bola HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.772",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.810",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8.0W",
+       "fr": "11.013",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Igdir FK",
+   "a": "Sivasspor",
+   "e": [
+    {
+     "ch": "TRT Spor Türkiye HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.054",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.096",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Turksat 4A",
+       "pos": "42.0E",
+       "fr": "11.794",
+       "pol": "R",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports Türkiye 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.676",
+       "pol": "V",
+       "sr": "24444",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "11.637",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Mardin 1969",
+   "a": "Sariyer",
+   "e": [
+    {
+     "ch": "TRT Kurdi HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Turksat 5B",
+       "pos": "42.0E",
+       "fr": "11.054",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.096",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "10.804",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 7 West A",
+       "pos": "7.0W",
+       "fr": "10.873",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "7/8"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports Türkiye Max 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.676",
+       "pol": "V",
+       "sr": "24444",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "11.513",
+       "pol": "H",
+       "sr": "29900",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Italy U-17",
+   "a": "Brazil U-17",
+   "e": [
+    {
+     "ch": "Al Kass 3 HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Badr 4",
+       "pos": "26.0E",
+       "fr": "12.245",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "5.6"
+      },
+      {
+       "sat": "Nilesat 201",
+       "pos": "7.0W",
+       "fr": "11.919",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "RAI Sport",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eutelsat 5 West B",
+       "pos": "5.0W",
+       "fr": "11.179",
+       "pol": "V",
+       "sr": "35300",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "RAI Sport+ HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Hotbird 13G",
+       "pos": "13.0E",
+       "fr": "11.013",
+       "pol": "H",
+       "sr": "29900",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 5 West B",
+       "pos": "5.0W",
+       "fr": "11.179",
+       "pol": "V",
+       "sr": "35300",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "New World Sport 3 Togo",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "12.604",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sepsi OSK",
+   "a": "Corvinul Hunedoara",
+   "e": [
+    {
+     "ch": "Digi Sport 1 Romania HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Thor 6",
+       "pos": "0.8W",
+       "fr": "11.823",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Thor 5",
+       "pos": "0.8W",
+       "fr": "11.862",
+       "pol": "H",
+       "sr": "28000",
+       "fec": "7/8"
+      }
+     ]
+    },
+    {
+     "ch": "Prima Sport RO 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Thor 6",
+       "pos": "0.8W",
+       "fr": "11.900",
+       "pol": "H",
+       "sr": "28000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.290",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.524",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "7/8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Shafa Baku",
+   "a": "Neftchi",
+   "e": [
+    {
+     "ch": "CBC Sport HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "AzerSpace 1",
+       "pos": "46.0E",
+       "fr": "11.175",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Mali U-17",
+   "a": "Senegal U-17",
+   "e": [
+    {
+     "ch": "ORTM 1 Mali",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "12.604",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Intelsat 37e",
+       "pos": "18.0W",
+       "fr": "4.129",
+       "pol": "L",
+       "sr": "05750",
+       "fec": "1/2"
+      },
+      {
+       "sat": "SES 4",
+       "pos": "22.0W",
+       "fr": "12.570",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Intelsat 25",
+       "pos": "31.5W",
+       "fr": "12.339",
+       "pol": "V",
+       "sr": "08574",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Thor 6",
+       "pos": "5.0E",
+       "fr": "12.380",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 9B",
+       "pos": "9.0E",
+       "fr": "12.034",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Galaxy 19",
+       "pos": "97.0W",
+       "fr": "12.060",
+       "pol": "H",
+       "sr": "22000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "RTS 1 Senegal HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "AsiaSat 5",
+       "pos": "100.5E",
+       "fr": "4.080",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.356",
+       "pol": "H",
+       "sr": "45000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Amos 17",
+       "pos": "17.0E",
+       "fr": "11.968",
+       "pol": "V",
+       "sr": "34030",
+       "fec": "5/6"
+      },
+      {
+       "sat": "SES 4",
+       "pos": "22.0W",
+       "fr": "11.551",
+       "pol": "V",
+       "sr": "45000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "SES 4",
+       "pos": "22.0W",
+       "fr": "10.986",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "SES 4",
+       "pos": "22.0W",
+       "fr": "10.986",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "SES 5",
+       "pos": "5.0E",
+       "fr": "12.303",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 9B",
+       "pos": "9.0E",
+       "fr": "12.034",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Galaxy 19",
+       "pos": "97.0W",
+       "fr": "12.177",
+       "pol": "V",
+       "sr": "23000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "RTS 2 Senegal HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.356",
+       "pol": "H",
+       "sr": "45000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Amos 17",
+       "pos": "17.0E",
+       "fr": "11.968",
+       "pol": "V",
+       "sr": "34030",
+       "fec": "5/6"
+      },
+      {
+       "sat": "SES 4",
+       "pos": "22.0W",
+       "fr": "11.551",
+       "pol": "V",
+       "sr": "45000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Al Kass 7 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Burgos",
+   "a": "Cádiz",
+   "e": [
+    {
+     "ch": "LaLiga Hypermotion HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "10.758",
+       "pol": "V",
+       "sr": "22000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "10.936",
+       "pol": "V",
+       "sr": "22000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Al Wasl",
+   "a": "Al Ittihad",
+   "e": [
+    {
+     "ch": "Al Kass 6 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.810",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8.0W",
+       "fr": "11.013",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA English 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.850",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "Futbol TV Uzbekistan",
+     "fta": false,
+     "f": [
+      {
+       "sat": "MonacoSat",
+       "pos": "52.0E",
+       "fr": "10.926",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "NSS 12",
+       "pos": "57.0E",
+       "fr": "11.610",
+       "pol": "H",
+       "sr": "20200",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Al Qadisiyah",
+   "a": "Al Shamal",
+   "e": [
+    {
+     "ch": "Al Kass 5 HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "TV Start Russia HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eutelsat 36C",
+       "pos": "35.9E",
+       "fr": "11.785",
+       "pol": "R",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 36C",
+       "pos": "35.9E",
+       "fr": "11.919",
+       "pol": "L",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Express AMU1",
+       "pos": "36.1E",
+       "fr": "12.380",
+       "pol": "L",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Express AT2",
+       "pos": "56.0E",
+       "fr": "12.034",
+       "pol": "L",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "ABS 2A",
+       "pos": "75.0E",
+       "fr": "11.605",
+       "pol": "V",
+       "sr": "43200",
+       "fec": "7/8"
+      }
+     ]
+    },
+    {
+     "ch": "Astro Football HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.932",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.810",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8.0W",
+       "fr": "11.013",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ludogorets",
+   "a": "Cherno More Varna",
+   "e": [
+    {
+     "ch": "Diema Sport HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "BulgariaSat 1",
+       "pos": "1.9E",
+       "fr": "12.418",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.137",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.271",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "7/8"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.565",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "AzerSpace 2",
+       "pos": "45.0E",
+       "fr": "12.520",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Spain U-17",
+   "a": "Argentina U-17",
+   "e": [
+    {
+     "ch": "Al Kass 1 HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Badr 4",
+       "pos": "26.0E",
+       "fr": "12.245",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Nilesat 201",
+       "pos": "7.0W",
+       "fr": "11.919",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Teledeporte España",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "10.729",
+       "pol": "V",
+       "sr": "23500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "New World Sport 2 Mauritius",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "12.562",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "TyC Sports Argentina",
+     "fta": false,
+     "f": [
+      {
+       "sat": "AMC 1",
+       "pos": "103.0W",
+       "fr": "3.800",
+       "pol": "H",
+       "sr": "29270",
+       "fec": "7/8"
+      },
+      {
+       "sat": "Intelsat 11",
+       "pos": "43.1W",
+       "fr": "4.030",
+       "pol": "V",
+       "sr": "24570",
+       "fec": "7/8"
+      },
+      {
+       "sat": "Amazonas 3",
+       "pos": "67.5W",
+       "fr": "12.172",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Galaxy 28",
+       "pos": "89.0W",
+       "fr": "11.800",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Kasimpasa",
+   "a": "Göztepe",
+   "e": [
+    {
+     "ch": "beIN Sports Türkiye 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.180",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "10.887",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "10.928",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rijeka",
+   "a": "Lokomotiva Zagreb",
+   "e": [
+    {
+     "ch": "MAX Sport 1 Hrvatska HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.512",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Panetolikos",
+   "a": "Atromitos",
+   "e": [
+    {
+     "ch": "Nova Sports 1 League HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hotbird 13F",
+       "pos": "13.0E",
+       "fr": "11.938",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 9B",
+       "pos": "9.0E",
+       "fr": "12.169",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bnei Yehuda",
+   "a": "Maccabi Jaffa",
+   "e": [
+    {
+     "ch": "5 PLUS Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Maccabi Kiryat Gat",
+   "a": "Hapoel Kfar Shalem",
+   "e": [
+    {
+     "ch": "5 LIVE Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Kafr Qasim",
+   "a": "Maccabi Bnei Raina",
+   "e": [
+    {
+     "ch": "5 STARS Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Maccabi Herzliya",
+   "a": "Hapoel Rishon LeZion",
+   "e": [
+    {
+     "ch": "5 SPORT Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.140",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "5 STARS Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Erokspor",
+   "a": "Pendikspor",
+   "e": [
+    {
+     "ch": "TRT Spor Türkiye HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.054",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.096",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Turksat 4A",
+       "pos": "42.0E",
+       "fr": "11.794",
+       "pol": "R",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports Türkiye 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.676",
+       "pol": "V",
+       "sr": "24444",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "11.637",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fatih Karagümrük",
+   "a": "Vanspor",
+   "e": [
+    {
+     "ch": "TRT Kurdi HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.096",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Turksat 5B",
+       "pos": "42.0E",
+       "fr": "11.054",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "10.804",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 7 West A",
+       "pos": "7.0W",
+       "fr": "10.873",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "7/8"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports Türkiye Max 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Turksat 3A",
+       "pos": "42.0E",
+       "fr": "11.676",
+       "pol": "V",
+       "sr": "24444",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Eutelsat 7C",
+       "pos": "7.0E",
+       "fr": "11.513",
+       "pol": "H",
+       "sr": "29900",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Venezia",
+   "a": "Sassuolo",
+   "e": [
+    {
+     "ch": "Arena M2 Premium MKD HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.246",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Arena Premium 2 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.429",
+       "pol": "V",
+       "sr": "28330",
+       "fec": "3/5"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.402",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.480",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "DAZN 1 Italia HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hotbird 13F",
+       "pos": "13.0E",
+       "fr": "11.843",
+       "pol": "V",
+       "sr": "29900",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "DAZN 2 Bar Deutsch HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "11.798",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "9/0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Córdoba",
+   "a": "Las Palmas",
+   "e": [
+    {
+     "ch": "LaLiga Hypermotion 2",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 1KR",
+       "pos": "19.2E",
+       "fr": "11.686",
+       "pol": "V",
+       "sr": "22000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "LaLiga Hypermotion HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "10.758",
+       "pol": "V",
+       "sr": "22000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "10.936",
+       "pol": "V",
+       "sr": "22000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Maccabi Netanya",
+   "a": "Maccabi Petah Tikva",
+   "e": [
+    {
+     "ch": "Sport 2 Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "12.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Viborg",
+   "a": "SønderjyskE",
+   "e": [
+    {
+     "ch": "Arena Sport 3 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3B",
+       "pos": "23.5E",
+       "fr": "11.798",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "TV2 Sport X Dansk HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Thor 6",
+       "pos": "0.8W",
+       "fr": "10.716",
+       "pol": "H",
+       "sr": "25000",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Wisla Plock",
+   "a": "Slask Wroclaw",
+   "e": [
+    {
+     "ch": "Arena Sport 1x2 Srbija",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.366",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.402",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Canal+ Sport 3 Polska HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hotbird 13G",
+       "pos": "13.0E",
+       "fr": "10.892",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Anorthosis",
+   "a": "AEK Larnaca",
+   "e": [
+    {
+     "ch": "Arena Sport 4 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3B",
+       "pos": "23.5E",
+       "fr": "11.798",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Magenta Hellas Sport 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hotbird 13F",
+       "pos": "13.0E",
+       "fr": "11.938",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 9B",
+       "pos": "9.0E",
+       "fr": "12.399",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Dinamo Bucharest",
+   "a": "Otelul Galati",
+   "e": [
+    {
+     "ch": "Digi Sport 1 Romania HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Thor 6",
+       "pos": "0.8W",
+       "fr": "11.823",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Thor 5",
+       "pos": "0.8W",
+       "fr": "11.862",
+       "pol": "H",
+       "sr": "28000",
+       "fec": "7/8"
+      }
+     ]
+    },
+    {
+     "ch": "Prima Sport RO 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Thor 6",
+       "pos": "0.8W",
+       "fr": "11.900",
+       "pol": "H",
+       "sr": "28000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.524",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "7/8"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.290",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bnei Sakhnin",
+   "a": "Hapoel Tel Aviv",
+   "e": [
+    {
+     "ch": "Sport 1 Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "União Leiria",
+   "a": "Chaves",
+   "e": [
+    {
+     "ch": "Sport TV+ Portugal",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hispasat 30W-5",
+       "pos": "30.0W",
+       "fr": "12.476",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Sport TV6 Portugal HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hispasat 30W-5",
+       "pos": "30.0W",
+       "fr": "12.360",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Esteghlal Tehran",
+   "a": "Neftchi",
+   "e": [
+    {
+     "ch": "Al Kass 7 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Astro Arena Bola 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.892",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA 4 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.810",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8.0W",
+       "fr": "11.054",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "Futbol TV Uzbekistan",
+     "fta": false,
+     "f": [
+      {
+       "sat": "MonacoSat",
+       "pos": "52.0E",
+       "fr": "10.926",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "NSS 12",
+       "pos": "57.0E",
+       "fr": "11.610",
+       "pol": "H",
+       "sr": "20200",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Al Sadd",
+   "a": "Air Force Club",
+   "e": [
+    {
+     "ch": "Al Kass 5 HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Astro Arena Bola HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.772",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.810",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8.0W",
+       "fr": "11.013",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA English 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.850",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Al Hilal",
+   "a": "Al Ain",
+   "e": [
+    {
+     "ch": "Al Kass 6 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.770",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "IRIB Varzesh HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Badr 5",
+       "pos": "26.0E",
+       "fr": "11.881",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Intelsat 39",
+       "pos": "62.0E",
+       "fr": "11.555",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "TV Start Russia HD",
+     "fta": true,
+     "f": [
+      {
+       "sat": "Eutelsat 36C",
+       "pos": "35.9E",
+       "fr": "11.919",
+       "pol": "L",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 36C",
+       "pos": "35.9E",
+       "fr": "11.785",
+       "pol": "R",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Express AMU1",
+       "pos": "36.1E",
+       "fr": "12.380",
+       "pol": "L",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Express AT2",
+       "pos": "56.0E",
+       "fr": "12.034",
+       "pol": "L",
+       "sr": "27500",
+       "fec": "3/4"
+      },
+      {
+       "sat": "ABS 2A",
+       "pos": "75.0E",
+       "fr": "11.605",
+       "pol": "V",
+       "sr": "43200",
+       "fec": "7/8"
+      }
+     ]
+    },
+    {
+     "ch": "Astro Football HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.932",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "PSV Youths",
+   "a": "De Graafschap",
+   "e": [
+    {
+     "ch": "ESPN 1 Nederland HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "11.739",
+       "pol": "V",
+       "sr": "29900",
+       "fec": "3/4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Guiseley",
+   "a": "Notts County",
+   "e": [
+    {
+     "ch": "Arena Sport 1 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.366",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.460",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Astro Grandstand HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.932",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "Diema Sport 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hotbird 13F",
+       "pos": "13.0E",
+       "fr": "12.673",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.156",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Hellas Sat 3",
+       "pos": "39.0E",
+       "fr": "12.137",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "TNT Sports 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 10B",
+       "pos": "10.0E",
+       "fr": "11.222",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Astra 2G",
+       "pos": "28.2E",
+       "fr": "11.612",
+       "pol": "H",
+       "sr": "22000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Astra 2G",
+       "pos": "28.2E",
+       "fr": "11.582",
+       "pol": "H",
+       "sr": "23000",
+       "fec": "2/3"
+      },
+      {
+       "sat": "SES 6",
+       "pos": "40.5W",
+       "fr": "4.132",
+       "pol": "R",
+       "sr": "22500",
+       "fec": "3/5"
+      },
+      {
+       "sat": "NSS 12",
+       "pos": "57.0E",
+       "fr": "3.775",
+       "pol": "L",
+       "sr": "09583",
+       "fec": "2/3"
+      },
+      {
+       "sat": "NSS 12",
+       "pos": "57.0E",
+       "fr": "3.798",
+       "pol": "R",
+       "sr": "19167",
+       "fec": "3/5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fiorentina",
+   "a": "Cagliari",
+   "e": [
+    {
+     "ch": "Arena M2 Premium MKD HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.246",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Arena Premium 2 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.429",
+       "pol": "V",
+       "sr": "28330",
+       "fec": "3/5"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.402",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.480",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "DAZN 2 Bar Deutsch HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "11.798",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "9/0"
+      }
+     ]
+    },
+    {
+     "ch": "Magenta Hellas Sport 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hotbird 13F",
+       "pos": "13.0E",
+       "fr": "12.130",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Eutelsat 9B",
+       "pos": "9.0E",
+       "fr": "12.284",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rodez",
+   "a": "Reims",
+   "e": [
+    {
+     "ch": "beIN Sports France 2 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 1M",
+       "pos": "19.2E",
+       "fr": "11.856",
+       "pol": "V",
+       "sr": "29700",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 5 West A",
+       "pos": "5.0W",
+       "fr": "12.564",
+       "pol": "V",
+       "sr": "29950",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA French 1 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "11.390",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sevilla",
+   "a": "Málaga",
+   "e": [
+    {
+     "ch": "Arena M1 Premium MKD HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.246",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Arena Premium 1 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "11.366",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.402",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports 1 HD (Astro)",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "11.142",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Measat 3b",
+       "pos": "91.5E",
+       "fr": "10.812",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "5/6"
+      }
+     ]
+    },
+    {
+     "ch": "beIN Sports MENA 4 HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eshail 2",
+       "pos": "25.5E",
+       "fr": "10.810",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "2/3"
+      },
+      {
+       "sat": "Eutelsat 8 West B",
+       "pos": "8.0W",
+       "fr": "11.054",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Hibernian",
+   "a": "Rangers",
+   "e": [
+    {
+     "ch": "5 LIVE Israel HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Dror 1",
+       "pos": "4.0W",
+       "fr": "11.259",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "2/3"
+      }
+     ]
+    },
+    {
+     "ch": "Arena M3 Premium MKD HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.246",
+       "pol": "V",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Arena Premium 3 Srbija HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Eutelsat 16A",
+       "pos": "16.0E",
+       "fr": "10.721",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      },
+      {
+       "sat": "Astra 3C",
+       "pos": "23.5E",
+       "fr": "12.422",
+       "pol": "H",
+       "sr": "30000",
+       "fec": "3/4"
+      }
+     ]
+    },
+    {
+     "ch": "Sky Sports Football HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Astra 2E",
+       "pos": "28.2E",
+       "fr": "12.090",
+       "pol": "V",
+       "sr": "29500",
+       "fec": "8/9"
+      },
+      {
+       "sat": "Astra 2E",
+       "pos": "28.2E",
+       "fr": "11.934",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "5/6"
+      },
+      {
+       "sat": "Astra 2E",
+       "pos": "28.2E",
+       "fr": "12.012",
+       "pol": "V",
+       "sr": "27500",
+       "fec": "2/3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Alverca",
+   "a": "Moreirense",
+   "e": [
+    {
+     "ch": "Sport TV1 Portugal HD",
+     "fta": false,
+     "f": [
+      {
+       "sat": "Hispasat 30W-5",
+       "pos": "30.0W",
+       "fr": "12.246",
+       "pol": "H",
+       "sr": "27500",
+       "fec": "3/4"
       }
      ]
     }
    ]
   }
  ],
- "feedsDate": "2026-12-06",
+ "feedsDate": "2026-12-07",
  "feedsSrc": "https://goalsat.com/",
  "comms": [
   {
