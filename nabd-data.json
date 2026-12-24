@@ -2,12 +2,160 @@
   "site": "نبض الملعب",
   "updated": "2026-12-24",
   "ticker": [],
-  "featured": "supercup-1",
+  "featured": "",
   "matches": [
     {
+      "id": "epl-122-23-masry-gouna",
+      "home": {
+        "name": "المصري",
+        "short": "MAS",
+        "color": "#0e7a4b",
+        "logo": ""
+      },
+      "away": {
+        "name": "الجونة",
+        "short": "GOU",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-23",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "",
+      "status": "finished",
+      "score": "5-2",
+      "stream": "",
+      "note": "الجولة 12"
+    },
+    {
+      "id": "epl-122-23-smouha-pyramids",
+      "home": {
+        "name": "سموحة",
+        "short": "SMU",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "#0d5cb6",
+        "logo": ""
+      },
+      "date": "2026-12-23",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "",
+      "status": "finished",
+      "score": "0-0",
+      "stream": "",
+      "note": "الجولة 12"
+    },
+    {
+      "id": "epl-122-23-zamalek-talaea",
+      "home": {
+        "name": "الزمالك",
+        "short": "ZAM",
+        "color": "#f2f2f2",
+        "logo": ""
+      },
+      "away": {
+        "name": "طلائع الجيش",
+        "short": "TAL",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-23",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "",
+      "status": "finished",
+      "score": "1-0",
+      "stream": "",
+      "note": "الجولة 12 — هدف عدي الدباغ (37)"
+    },
+    {
+      "id": "epl-122-24-ittihad-zed",
+      "home": {
+        "name": "الاتحاد السكندري",
+        "short": "ETI",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "زد",
+        "short": "ZED",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-24",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "",
+      "status": "live",
+      "score": "0-0",
+      "stream": "",
+      "note": "الجولة 12"
+    },
+    {
+      "id": "epl-122-24-ceramica-ahly",
+      "home": {
+        "name": "سيراميكا كليوباترا",
+        "short": "CER",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "الأهلي",
+        "short": "AHL",
+        "color": "#d21f26",
+        "logo": ""
+      },
+      "date": "2026-12-24",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 12 — استاد المقاولون العرب"
+    },
+    {
+      "id": "epl-122-24-suez-modern",
+      "home": {
+        "name": "السويس بتروجت",
+        "short": "PET",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "مودرن سبورت",
+        "short": "MOD",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-24",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 12 — استاد السويس"
+    },
+    {
       "id": "supercup-1",
-      "home": { "name": "الأهلي", "short": "AHL", "color": "#d21f26", "logo": "" },
-      "away": { "name": "بيراميدز", "short": "PYR", "color": "#0d5cb6", "logo": "" },
+      "home": {
+        "name": "الأهلي",
+        "short": "AHL",
+        "color": "#d21f26",
+        "logo": ""
+      },
+      "away": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "#0d5cb6",
+        "logo": ""
+      },
       "date": "",
       "time": "",
       "league": "كأس السوبر المصري",
@@ -15,12 +163,22 @@
       "status": "upcoming",
       "score": "",
       "stream": "",
-      "note": "نصف نهائي — الدوحة، الموعد لم يعلن بعد"
+      "note": "نصف نهائي — الموعد والمكان لم يحدد"
     },
     {
       "id": "supercup-2",
-      "home": { "name": "الزمالك", "short": "ZAM", "color": "#f2f2f2", "logo": "" },
-      "away": { "name": "المصري", "short": "MAS", "color": "#0e7a4b", "logo": "" },
+      "home": {
+        "name": "الزمالك",
+        "short": "ZAM",
+        "color": "#f2f2f2",
+        "logo": ""
+      },
+      "away": {
+        "name": "المصري",
+        "short": "MAS",
+        "color": "#0e7a4b",
+        "logo": ""
+      },
       "date": "",
       "time": "",
       "league": "كأس السوبر المصري",
@@ -28,12 +186,28 @@
       "status": "upcoming",
       "score": "",
       "stream": "",
-      "note": "نصف نهائي — الدوحة، الموعد لم يعلن بعد"
+      "note": "نصف نهائي — الموعد والمكان لم يحدد"
     }
   ],
   "favorites": [
-    { "name": "الأهلي", "short": "AHL", "color": "#d21f26", "logo": "" },
-    { "name": "الزمالك", "short": "ZAM", "color": "#f2f2f2", "logo": "" },
-    { "name": "ريال مدريد", "short": "RMA", "color": "#febe10", "logo": "" }
-  ]
+    {
+      "name": "الأهلي",
+      "short": "AHL",
+      "color": "#d21f26",
+      "logo": ""
+    },
+    {
+      "name": "الزمالك",
+      "short": "ZAM",
+      "color": "#f2f2f2",
+      "logo": ""
+    },
+    {
+      "name": "ريال مدريد",
+      "short": "RMA",
+      "color": "#febe10",
+      "logo": ""
+    }
+  ],
+  "telegram": ""
 }
