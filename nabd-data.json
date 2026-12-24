@@ -1,6 +1,6 @@
 {
   "site": "نبض الملعب",
-  "updated": "2026-12-24 19:50",
+  "updated": "2026-12-24 19:52",
   "ticker": [],
   "featured": "",
   "matches": [
@@ -91,10 +91,61 @@
       "time": "17:00",
       "league": "الدوري المصري",
       "channel": "",
-      "status": "live",
-      "score": "0-0",
+      "status": "finished",
+      "score": "2-0",
       "stream": "",
-      "note": "الجولة 12"
+      "note": "الجولة 12 — استاد الإسكندرية",
+      "live_events": [
+        {
+          "minute": 13,
+          "type": "info",
+          "team": "home",
+          "player": "",
+          "text": "توقف اللعب لانقطاع الإضاءة في استاد الإسكندرية"
+        },
+        {
+          "minute": 20,
+          "type": "info",
+          "team": "home",
+          "player": "",
+          "text": "توقف ثانٍ لانقطاع الإضاءة"
+        },
+        {
+          "minute": 24,
+          "type": "info",
+          "team": "home",
+          "player": "",
+          "text": "توقف ثالث لانقطاع الإضاءة"
+        },
+        {
+          "minute": 45,
+          "type": "ht",
+          "team": "",
+          "player": "",
+          "text": "نهاية الشوط الأول 0-0 (حكم المباراة احتسب وقتًا بدلًا كبيرًا بسبب التوقفات)"
+        },
+        {
+          "minute": 60,
+          "type": "goal",
+          "team": "home",
+          "player": "يسري وحيد",
+          "text": "هدف للاتحاد السكندري — 1-0"
+        },
+        {
+          "minute": 81,
+          "type": "goal",
+          "team": "home",
+          "player": "محمد التوني",
+          "text": "هدف للاتحاد السكندري — 2-0"
+        },
+        {
+          "minute": 90,
+          "type": "ft",
+          "team": "",
+          "player": "",
+          "text": "نهاية المباراة: الاتحاد السكندري 2-0 زد"
+        }
+      ]
     },
     {
       "id": "epl-122-24-ceramica-ahly",
