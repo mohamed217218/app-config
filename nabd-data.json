@@ -1,6 +1,6 @@
 {
   "site": "نبض الملعب",
-  "updated": "2026-12-24 19:52",
+  "updated": "2026-12-24 20:05",
   "ticker": [],
   "featured": "",
   "matches": [
@@ -165,10 +165,20 @@
       "time": "20:00",
       "league": "الدوري المصري",
       "channel": "",
-      "status": "upcoming",
-      "score": "",
+      "status": "live",
+      "score": "0-0",
       "stream": "",
-      "note": "الجولة 12 — استاد المقاولون العرب"
+      "note": "الجولة 12 — استاد المقاولون العرب",
+      "minute": 1,
+      "live_events": [
+        {
+          "minute": 1,
+          "type": "info",
+          "team": "",
+          "player": "",
+          "text": "بداية المباراة"
+        }
+      ]
     },
     {
       "id": "epl-122-24-suez-modern",
