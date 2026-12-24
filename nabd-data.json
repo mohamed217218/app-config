@@ -1,0 +1,39 @@
+{
+  "site": "نبض الملعب",
+  "updated": "2026-12-24",
+  "ticker": [],
+  "featured": "supercup-1",
+  "matches": [
+    {
+      "id": "supercup-1",
+      "home": { "name": "الأهلي", "short": "AHL", "color": "#d21f26", "logo": "" },
+      "away": { "name": "بيراميدز", "short": "PYR", "color": "#0d5cb6", "logo": "" },
+      "date": "",
+      "time": "",
+      "league": "كأس السوبر المصري",
+      "channel": "",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "نصف نهائي — الدوحة، الموعد لم يعلن بعد"
+    },
+    {
+      "id": "supercup-2",
+      "home": { "name": "الزمالك", "short": "ZAM", "color": "#f2f2f2", "logo": "" },
+      "away": { "name": "المصري", "short": "MAS", "color": "#0e7a4b", "logo": "" },
+      "date": "",
+      "time": "",
+      "league": "كأس السوبر المصري",
+      "channel": "",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "نصف نهائي — الدوحة، الموعد لم يعلن بعد"
+    }
+  ],
+  "favorites": [
+    { "name": "الأهلي", "short": "AHL", "color": "#d21f26", "logo": "" },
+    { "name": "الزمالك", "short": "ZAM", "color": "#f2f2f2", "logo": "" },
+    { "name": "ريال مدريد", "short": "RMA", "color": "#febe10", "logo": "" }
+  ]
+}
