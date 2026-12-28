@@ -1,342 +1,199 @@
 {
   "site": "نبض الملعب",
-  "updated": "2026-12-24 21:59",
+  "updated": "2026-12-28",
   "ticker": [],
-  "featured": "",
+  "featured": "epl-13-ahl-eti",
   "matches": [
     {
-      "id": "epl-122-23-masry-gouna",
+      "id": "epl-13-enp-bnk",
       "home": {
-        "name": "المصري",
-        "short": "MAS",
-        "color": "#0e7a4b",
+        "name": "الشرقية إنبي",
+        "short": "ENP",
+        "color": "",
         "logo": ""
       },
       "away": {
+        "name": "البنك الأهلي",
+        "short": "BNK",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-27",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت بلس",
+      "status": "finished",
+      "score": "1-0",
+      "stream": "",
+      "note": "الجولة 13 — هدف حسام غانم (11) وطرد حواش من البنك الأهلي"
+    },
+    {
+      "id": "epl-13-pyr-zam",
+      "home": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "#0d5cb6",
+        "logo": ""
+      },
+      "away": {
+        "name": "الزمالك",
+        "short": "ZAM",
+        "color": "#f2f2f2",
+        "logo": ""
+      },
+      "date": "2026-12-27",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1 / أون سبورت ماكس",
+      "status": "finished",
+      "score": "1-0",
+      "stream": "",
+      "note": "الجولة 13 — ناصر ماهر (6) من ركلة جزاء — الدباغ أهدر ركلة جزاء وأُلغي هدفان للزمالك للتسلل"
+    },
+    {
+      "id": "epl-13-gou-gha",
+      "home": {
         "name": "الجونة",
         "short": "GOU",
         "color": "",
         "logo": ""
       },
-      "date": "2026-12-23",
+      "away": {
+        "name": "غزل المحلة",
+        "short": "GHA",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-28",
       "time": "17:00",
       "league": "الدوري المصري",
-      "channel": "",
+      "channel": "أون سبورت بلس",
       "status": "finished",
-      "score": "5-2",
+      "score": "0-1",
       "stream": "",
-      "note": "الجولة 12"
+      "note": "الجولة 13 — استاد خالد بشارة — هدف أحمد عثمان (37)"
     },
     {
-      "id": "epl-122-23-smouha-pyramids",
+      "id": "epl-13-mok-abu",
       "home": {
-        "name": "سموحة",
-        "short": "SMU",
+        "name": "المقاولون العرب",
+        "short": "MOK",
         "color": "",
         "logo": ""
       },
       "away": {
-        "name": "بيراميدز",
-        "short": "PYR",
-        "color": "#0d5cb6",
-        "logo": ""
-      },
-      "date": "2026-12-23",
-      "time": "20:00",
-      "league": "الدوري المصري",
-      "channel": "",
-      "status": "finished",
-      "score": "0-0",
-      "stream": "",
-      "note": "الجولة 12"
-    },
-    {
-      "id": "epl-122-23-zamalek-talaea",
-      "home": {
-        "name": "الزمالك",
-        "short": "ZAM",
-        "color": "#f2f2f2",
-        "logo": ""
-      },
-      "away": {
-        "name": "طلائع الجيش",
-        "short": "TAL",
+        "name": "أبو قير للأسمدة",
+        "short": "ABU",
         "color": "",
         "logo": ""
       },
-      "date": "2026-12-23",
-      "time": "20:00",
+      "date": "2026-12-28",
+      "time": "17:00",
       "league": "الدوري المصري",
-      "channel": "",
+      "channel": "أون سبورت 1",
       "status": "finished",
       "score": "1-0",
       "stream": "",
-      "note": "الجولة 12 — هدف عدي الدباغ (37)"
+      "note": "الجولة 13 — استاد المقاولون العرب — هدف أحمد مجدي (74)"
     },
     {
-      "id": "epl-122-24-ittihad-zed",
+      "id": "epl-13-ahl-eti",
       "home": {
+        "name": "الأهلي",
+        "short": "AHL",
+        "color": "#d21f26",
+        "logo": ""
+      },
+      "away": {
         "name": "الاتحاد السكندري",
         "short": "ETI",
         "color": "",
         "logo": ""
       },
-      "away": {
-        "name": "زد",
-        "short": "ZED",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
+      "status": "finished",
+      "score": "3-0",
+      "stream": "",
+      "note": "الجولة 13 — استاد السلام — زيزو (45+2 ركلة جزاء، 55) وهادي رياض (87) — الأهلي 30 نقطة في المركز الثاني بفارق 7 عن بيراميدز"
+    },
+    {
+      "id": "epl-13-qan-pet",
+      "home": {
+        "name": "القناة",
+        "short": "QAN",
         "color": "",
         "logo": ""
       },
-      "date": "2026-12-24",
-      "time": "17:00",
+      "away": {
+        "name": "منتخب السويس بتروجت",
+        "short": "PET",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-28",
+      "time": "20:00",
       "league": "الدوري المصري",
-      "channel": "",
+      "channel": "أون سبورت بلس",
       "status": "finished",
-      "score": "2-0",
+      "score": "0-0",
       "stream": "",
-      "note": "الجولة 12 — استاد الإسكندرية",
-      "live_events": [
-        {
-          "minute": 13,
-          "type": "info",
-          "team": "home",
-          "player": "",
-          "text": "توقف اللعب لانقطاع الإضاءة في استاد الإسكندرية"
-        },
-        {
-          "minute": 20,
-          "type": "info",
-          "team": "home",
-          "player": "",
-          "text": "توقف ثانٍ لانقطاع الإضاءة"
-        },
-        {
-          "minute": 24,
-          "type": "info",
-          "team": "home",
-          "player": "",
-          "text": "توقف ثالث لانقطاع الإضاءة"
-        },
-        {
-          "minute": 45,
-          "type": "ht",
-          "team": "",
-          "player": "",
-          "text": "نهاية الشوط الأول 0-0 (حكم المباراة احتسب وقتًا بدلًا كبيرًا بسبب التوقفات)"
-        },
-        {
-          "minute": 60,
-          "type": "goal",
-          "team": "home",
-          "player": "يسري وحيد",
-          "text": "هدف للاتحاد السكندري — 1-0"
-        },
-        {
-          "minute": 81,
-          "type": "goal",
-          "team": "home",
-          "player": "محمد التوني",
-          "text": "هدف للاتحاد السكندري — 2-0"
-        },
-        {
-          "minute": 90,
-          "type": "ft",
-          "team": "",
-          "player": "",
-          "text": "نهاية المباراة: الاتحاد السكندري 2-0 زد"
-        }
-      ]
+      "note": "الجولة 13 — استاد هيئة قناة السويس — تعادل سلبي"
     },
     {
-      "id": "epl-122-24-ceramica-ahly",
+      "id": "epl-13-wad-asp",
       "home": {
+        "name": "وادي دجلة",
+        "short": "WAD",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "بترول أسيوط",
+        "short": "ASP",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-29",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 13 — استاد السلام"
+    },
+    {
+      "id": "epl-13-tal-cer",
+      "home": {
+        "name": "طلائع الجيش",
+        "short": "TAL",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
         "name": "سيراميكا كليوباترا",
         "short": "CER",
         "color": "",
         "logo": ""
       },
-      "away": {
-        "name": "الأهلي",
-        "short": "AHL",
-        "color": "#d21f26",
-        "logo": ""
-      },
-      "date": "2026-12-24",
-      "time": "20:00",
+      "date": "2026-12-29",
+      "time": "17:00",
       "league": "الدوري المصري",
-      "channel": "",
-      "status": "finished",
-      "score": "2-2",
+      "channel": "أون سبورت ماكس",
+      "status": "upcoming",
+      "score": "",
       "stream": "",
-      "note": "الجولة 12 — استاد المقاولون العرب",
-      "minute": 90,
-      "live_events": [
-        {
-          "minute": 1,
-          "type": "info",
-          "team": "",
-          "player": "",
-          "text": "بداية المباراة"
-        },
-        {
-          "minute": 24,
-          "type": "goal",
-          "team": "home",
-          "player": "نيجك جراديشار",
-          "text": "هدف لسيراميكا كليوباترا — 1-0"
-        },
-        {
-          "minute": 29,
-          "type": "goal",
-          "team": "home",
-          "player": "نيجك جراديشار",
-          "text": "هدف ثانٍ لسيراميكا كليوباترا — 2-0 (ثنائية في أقل من خمس دقائق)"
-        },
-        {
-          "minute": 35,
-          "type": "sub",
-          "team": "away",
-          "player": "توفيق محمد",
-          "text": "تبديل للأهلي: توفيق محمد دخل بدلًا من أحمد نبيل كوكا"
-        },
-        {
-          "minute": 35,
-          "type": "sub",
-          "team": "away",
-          "player": "مروان عطية",
-          "text": "تبديل للأهلي: مروان عطية دخل بدلًا من علي محمود"
-        },
-        {
-          "minute": 45,
-          "type": "ht",
-          "team": "",
-          "player": "",
-          "text": "نهاية الشوط الأول: سيراميكا كليوباترا 2-0 الأهلي"
-        },
-        {
-          "minute": 46,
-          "type": "yellow",
-          "team": "home",
-          "player": "جاستس ارثر",
-          "text": "إنذار لسيراميكا (جاستس ارثر)"
-        },
-        {
-          "minute": 46,
-          "type": "sub",
-          "team": "away",
-          "player": "محمود صلاح",
-          "text": "تبديل للأهلي: محمود صلاح دخل بدلًا من سفيان بنجديدة"
-        },
-        {
-          "minute": 51,
-          "type": "goal",
-          "team": "away",
-          "player": "أشرف بن شرقي",
-          "text": "هدف للأهلي — 2-1"
-        },
-        {
-          "minute": 55,
-          "type": "yellow",
-          "team": "home",
-          "player": "احمد رمضان",
-          "text": "إنذار لسيراميكا (احمد رمضان)"
-        },
-        {
-          "minute": 58,
-          "type": "sub",
-          "team": "home",
-          "player": "سمير العراقي",
-          "text": "تبديل لسيراميكا: سمير العراقي دخل بدلًا من بيتر كوركيس"
-        },
-        {
-          "minute": 62,
-          "type": "sub",
-          "team": "home",
-          "player": "إبراهيم محمد",
-          "text": "تبديل لسيراميكا: إبراهيم محمد دخل بدلًا من أحمد بلحاج"
-        },
-        {
-          "minute": 70,
-          "type": "goal",
-          "team": "away",
-          "player": "أشرف بن شرقي",
-          "text": "هدف التعادل للأهلي — 2-2 (ثنائية لبن شرقي)"
-        },
-        {
-          "minute": 76,
-          "type": "sub",
-          "team": "home",
-          "player": "رجب نبيل",
-          "text": "تبديل لسيراميكا: رجب نبيل دخل بدلًا من مروان عثمان"
-        },
-        {
-          "minute": 76,
-          "type": "sub",
-          "team": "home",
-          "player": "خالد النبريص",
-          "text": "تبديل لسيراميكا: خالد النبريص دخل بدلًا من عمرو قلاوة"
-        },
-        {
-          "minute": 86,
-          "type": "sub",
-          "team": "away",
-          "player": "طاهر محمد",
-          "text": "تبديل للأهلي: طاهر محمد دخل بدلًا من محمد هاني"
-        }
-      ]
+      "note": "الجولة 13 — استاد جهاز الرياضة"
     },
     {
-      "id": "epl-122-24-suez-modern",
+      "id": "epl-13-mod-mas",
       "home": {
-        "name": "السويس بتروجت",
-        "short": "PET",
-        "color": "",
-        "logo": ""
-      },
-      "away": {
         "name": "مودرن سبورت",
         "short": "MOD",
         "color": "",
-        "logo": ""
-      },
-      "date": "2026-12-24",
-      "time": "20:00",
-      "league": "الدوري المصري",
-      "channel": "",
-      "status": "upcoming",
-      "score": "",
-      "stream": "",
-      "note": "الجولة 12 — استاد السويس"
-    },
-    {
-      "id": "supercup-1",
-      "home": {
-        "name": "الأهلي",
-        "short": "AHL",
-        "color": "#d21f26",
-        "logo": ""
-      },
-      "away": {
-        "name": "بيراميدز",
-        "short": "PYR",
-        "color": "#0d5cb6",
-        "logo": ""
-      },
-      "date": "",
-      "time": "",
-      "league": "كأس السوبر المصري",
-      "channel": "",
-      "status": "upcoming",
-      "score": "",
-      "stream": "",
-      "note": "نصف نهائي — الموعد والمكان لم يحدد"
-    },
-    {
-      "id": "supercup-2",
-      "home": {
-        "name": "الزمالك",
-        "short": "ZAM",
-        "color": "#f2f2f2",
         "logo": ""
       },
       "away": {
@@ -345,14 +202,37 @@
         "color": "#0e7a4b",
         "logo": ""
       },
-      "date": "",
-      "time": "",
-      "league": "كأس السوبر المصري",
-      "channel": "",
+      "date": "2026-12-29",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
       "status": "upcoming",
       "score": "",
       "stream": "",
-      "note": "نصف نهائي — الموعد والمكان لم يحدد"
+      "note": "الجولة 13 — استاد السويس الجديد"
+    },
+    {
+      "id": "epl-13-zed-smh",
+      "home": {
+        "name": "زد",
+        "short": "ZED",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "سموحة",
+        "short": "SMH",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-29",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "لم يحدد",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 13 — استاد المقاولون العرب"
     }
   ],
   "favorites": [
@@ -374,6 +254,5 @@
       "color": "#febe10",
       "logo": ""
     }
-  ],
-  "telegram": ""
+  ]
 }
