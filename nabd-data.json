@@ -2,7 +2,7 @@
   "site": "نبض الملعب",
   "updated": "2026-12-29",
   "ticker": [],
-  "featured": "epl-13-mod-mas",
+  "featured": "cup-16-zam-enp",
   "matches": [
     {
       "id": "epl-13-gou-gha",
@@ -114,10 +114,10 @@
       "time": "17:00",
       "league": "الدوري المصري",
       "channel": "أون سبورت 1",
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "1-1",
       "stream": "",
-      "note": "الجولة 13 — استاد السلام"
+      "note": "الجولة 13 — استاد السلام — زياد أسامة (دجلة) وتشي بوندي (بترول أسيوط)"
     },
     {
       "id": "epl-13-tal-cer",
@@ -137,10 +137,10 @@
       "time": "17:00",
       "league": "الدوري المصري",
       "channel": "أون سبورت ماكس",
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "1-1",
       "stream": "",
-      "note": "الجولة 13 — استاد جهاز الرياضة"
+      "note": "الجولة 13 — ملعب أكاديمية القوات المسلحة — يحيى مصطفى (50) وجراديشار (58 من ركلة جزاء)"
     },
     {
       "id": "epl-13-mod-mas",
@@ -160,10 +160,10 @@
       "time": "20:00",
       "league": "الدوري المصري",
       "channel": "أون سبورت 1",
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "0-0",
       "stream": "",
-      "note": "الجولة 13 — استاد السويس الجديد"
+      "note": "الجولة 13 — استاد السويس الجديد — تعادل سلبي"
     },
     {
       "id": "epl-13-zed-smh",
@@ -183,10 +183,10 @@
       "time": "20:00",
       "league": "الدوري المصري",
       "channel": "أون سبورت ماكس",
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "0-0",
       "stream": "",
-      "note": "الجولة 13 — استاد المقاولون العرب"
+      "note": "الجولة 13 — استاد المقاولون العرب — تعادل سلبي"
     },
     {
       "id": "cup-16-zam-enp",
