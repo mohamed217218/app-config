@@ -1,6 +1,6 @@
 {
   "site": "نبض الملعب",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "ticker": [],
   "featured": "cup-16-zam-enp",
   "matches": [
@@ -233,6 +233,29 @@
       "score": "",
       "stream": "",
       "note": "دور الـ16 — استاد السلام"
+    },
+    {
+      "id": "cup-16-pyr-bnk",
+      "home": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "#0d5cb6",
+        "logo": ""
+      },
+      "away": {
+        "name": "البنك الأهلي",
+        "short": "BNK",
+        "color": "#f5a623",
+        "logo": ""
+      },
+      "date": "2026-12-31",
+      "time": "15:00",
+      "league": "كأس مصر",
+      "channel": "لم يحدد",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "دور الـ16 — استاد الدفاع الجوي"
     }
   ],
   "favorites": [
