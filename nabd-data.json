@@ -1,6 +1,6 @@
 {
   "site": "نبض الملعب",
-  "updated": "2026-12-30",
+  "updated": "2026-12-30 14:05",
   "ticker": [],
   "featured": "cup-16-zam-enp",
   "matches": [
@@ -25,7 +25,7 @@
       "status": "finished",
       "score": "0-1",
       "stream": "",
-      "note": "الجولة 13 — استاد خالد بشارة — هدف أحمد عثمان (37)"
+      "note": "الجولة 13 — استاد خالد بشارة — هدف أحمد عتمان (37)"
     },
     {
       "id": "epl-13-mok-abu",
@@ -251,7 +251,7 @@
       "date": "2026-12-31",
       "time": "15:00",
       "league": "كأس مصر",
-      "channel": "لم يحدد",
+      "channel": "أون سبورت",
       "status": "upcoming",
       "score": "",
       "stream": "",
