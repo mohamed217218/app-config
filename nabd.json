@@ -1,0 +1,607 @@
+{
+  "site": "نبض الملعب",
+  "updated": "2027-01-02 15:10",
+  "ticker": [
+    "السوبر المصري بثلاثة أندية: بيراميدز مع المصري 20 يناير في مصر والفائز مع الزمالك 27 يناير في الدوحة",
+    "الجولة 14 من الدوري المصري تبدأ الاثنين 4 يناير: الزمالك مع وادي دجلة والأهلي مع الجونة الثلاثاء",
+    "ربع نهائي كأس مصر: الأهلي مع المقاولون العرب والاتحاد السكندري مع إنبي وبيراميدز مع المصري وزد مع سيراميكا. المواعيد لم تُعلن بعد"
+  ],
+  "featured": "epl-14-zam-wad",
+  "matches": [
+    {
+      "id": "epl-13-gou-gha",
+      "home": {
+        "name": "الجونة",
+        "short": "GOU",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "غزل المحلة",
+        "short": "GHA",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-28",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت بلس",
+      "status": "finished",
+      "score": "0-1",
+      "stream": "",
+      "note": "الجولة 13 — استاد خالد بشارة — هدف أحمد عتمان (37)"
+    },
+    {
+      "id": "epl-13-mok-abu",
+      "home": {
+        "name": "المقاولون العرب",
+        "short": "MOK",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "أبو قير للأسمدة",
+        "short": "ABU",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-28",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
+      "status": "finished",
+      "score": "1-0",
+      "stream": "",
+      "note": "الجولة 13 — استاد المقاولون العرب — هدف أحمد مجدي «كهربا» (74)"
+    },
+    {
+      "id": "epl-13-ahl-eti",
+      "home": {
+        "name": "الأهلي",
+        "short": "AHL",
+        "color": "#d21f26",
+        "logo": ""
+      },
+      "away": {
+        "name": "الاتحاد السكندري",
+        "short": "ETI",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-28",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
+      "status": "finished",
+      "score": "3-0",
+      "stream": "",
+      "note": "الجولة 13 — استاد السلام — زيزو (45+2 ركلة جزاء، 55) وهادي رياض (87) — الأهلي 30 نقطة وصافة بفارق 7 عن بيراميدز"
+    },
+    {
+      "id": "epl-13-qan-pet",
+      "home": {
+        "name": "القناة",
+        "short": "QAN",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "بتروجت (منتخب السويس)",
+        "short": "PET",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-28",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت بلس",
+      "status": "finished",
+      "score": "0-0",
+      "stream": "",
+      "note": "الجولة 13 — استاد هيئة قناة السويس — تعادل سلبي"
+    },
+    {
+      "id": "epl-13-wad-asp",
+      "home": {
+        "name": "وادي دجلة",
+        "short": "WAD",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "بترول أسيوط",
+        "short": "ASP",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-29",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
+      "status": "finished",
+      "score": "1-1",
+      "stream": "",
+      "note": "الجولة 13 — استاد السلام — زياد أسامة (دجلة) وتشي بوندي (بترول أسيوط)"
+    },
+    {
+      "id": "epl-13-tal-cer",
+      "home": {
+        "name": "طلائع الجيش",
+        "short": "TAL",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "سيراميكا كليوباترا",
+        "short": "CER",
+        "color": "#8a1538",
+        "logo": ""
+      },
+      "date": "2026-12-29",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت ماكس",
+      "status": "finished",
+      "score": "1-1",
+      "stream": "",
+      "note": "الجولة 13 — ملعب أكاديمية القوات المسلحة — يحيى مصطفى (50) وجراديشار (58 من ركلة جزاء)"
+    },
+    {
+      "id": "epl-13-mod-mas",
+      "home": {
+        "name": "مودرن سبورت",
+        "short": "MOD",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "المصري",
+        "short": "MAS",
+        "color": "#0e7a4b",
+        "logo": ""
+      },
+      "date": "2026-12-29",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت 1",
+      "status": "finished",
+      "score": "0-0",
+      "stream": "",
+      "note": "الجولة 13 — استاد السويس الجديد — تعادل سلبي"
+    },
+    {
+      "id": "epl-13-zed-smh",
+      "home": {
+        "name": "زد",
+        "short": "ZED",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "سموحة",
+        "short": "SMH",
+        "color": "#0f6ab4",
+        "logo": ""
+      },
+      "date": "2026-12-29",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت ماكس",
+      "status": "finished",
+      "score": "1-0",
+      "stream": "",
+      "note": "الجولة 13 — استاد المقاولون العرب — عبد الرحمن البانوبي (90+1) وطرد بابي بادجي (سموحة) في الدقيقة 78"
+    },
+    {
+      "id": "cup-16-zam-enp",
+      "home": {
+        "name": "الزمالك",
+        "short": "ZAM",
+        "color": "#f2f2f2",
+        "logo": ""
+      },
+      "away": {
+        "name": "الشرقية إنبي",
+        "short": "ENP",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2026-12-31",
+      "time": "15:00",
+      "league": "كأس مصر",
+      "channel": "أون سبورت",
+      "status": "finished",
+      "score": "0-1",
+      "stream": "",
+      "note": "دور الـ16 — استاد هيئة قناة السويس — إنبي إلى ربع النهائي بهدف سيف الخشاب (67) — أهدر عماد ميهوب ركلة جزاء للزمالك (30) — إنبي يلاقي الاتحاد السكندري"
+    },
+    {
+      "id": "cup-16-pyr-bnk",
+      "home": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "#0d5cb6",
+        "logo": ""
+      },
+      "away": {
+        "name": "البنك الأهلي",
+        "short": "BNK",
+        "color": "#f5a623",
+        "logo": ""
+      },
+      "date": "2026-12-31",
+      "time": "15:00",
+      "league": "كأس مصر",
+      "channel": "أون سبورت",
+      "status": "finished",
+      "score": "1-0",
+      "stream": "",
+      "note": "دور الـ16 — هدف أحمد عبد القادر من ركلة جزاء (90+3) في الشوط الإضافي الأول — طرد نذير أبو علي (103) — بيراميدز يلاقي المصري البورسعيدي في ربع النهائي"
+    },
+    {
+      "id": "cup-16-ahl-pet",
+      "home": {
+        "name": "الأهلي",
+        "short": "AHL",
+        "color": "#d21f26",
+        "logo": ""
+      },
+      "away": {
+        "name": "بتروجت (منتخب السويس)",
+        "short": "PET",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-01",
+      "time": "17:00",
+      "league": "كأس مصر",
+      "channel": "أون سبورت",
+      "status": "finished",
+      "score": "2-0",
+      "stream": "",
+      "note": "دور الـ16 — استاد السلام — الحكم طارق مجدي — الشحات (115 ركلة جزاء) وبنجديدة (120) — الأهلي يلاقي المقاولون العرب في ربع النهائي"
+    },
+    {
+      "id": "epl-19-lee-eve",
+      "home": {
+        "name": "ليدز يونايتد",
+        "short": "LEE",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "إيفرتون",
+        "short": "EVE",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-01",
+      "time": "22:00",
+      "league": "الدوري الإنجليزي",
+      "channel": "",
+      "status": "finished",
+      "score": "3-1",
+      "stream": "",
+      "note": "الجولة 19 — إيلاند رود — أوكافور (9) ولونجستاف (24) وكالفيرت لوين (45+1) وألكاراز (80) — ليدز 33 نقطة"
+    },
+    {
+      "id": "epl-14-pyr-mok",
+      "home": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "المقاولون العرب",
+        "short": "MOK",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-04",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد الدفاع الجوي"
+    },
+    {
+      "id": "epl-14-smh-mod",
+      "home": {
+        "name": "سموحة",
+        "short": "SMH",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "مودرن سبورت",
+        "short": "MOD",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-04",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد برج العرب"
+    },
+    {
+      "id": "epl-14-zam-wad",
+      "home": {
+        "name": "الزمالك",
+        "short": "ZAM",
+        "color": "#f2f2f2",
+        "logo": ""
+      },
+      "away": {
+        "name": "وادي دجلة",
+        "short": "WAD",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-04",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد هيئة قناة السويس"
+    },
+    {
+      "id": "epl-14-gou-ahl",
+      "home": {
+        "name": "الجونة",
+        "short": "GOU",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "الأهلي",
+        "short": "AHL",
+        "color": "#d21f26",
+        "logo": ""
+      },
+      "date": "2027-01-05",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد خالد بشارة"
+    },
+    {
+      "id": "epl-14-gha-zed",
+      "home": {
+        "name": "غزل المحلة",
+        "short": "GHA",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "زد",
+        "short": "ZED",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-05",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد غزل المحلة"
+    },
+    {
+      "id": "epl-14-pet-enp",
+      "home": {
+        "name": "بتروجت (منتخب السويس)",
+        "short": "PET",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "الشرقية إنبي",
+        "short": "ENP",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-05",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد هيئة قناة السويس"
+    },
+    {
+      "id": "epl-14-asp-tal",
+      "home": {
+        "name": "بترول أسيوط",
+        "short": "ASP",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "طلائع الجيش",
+        "short": "TAL",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-06",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد الكلية الحربية"
+    },
+    {
+      "id": "epl-14-abu-qan",
+      "home": {
+        "name": "أبو قير للأسمدة",
+        "short": "ABU",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "القناة",
+        "short": "QAN",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-06",
+      "time": "17:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد برج العرب"
+    },
+    {
+      "id": "epl-14-mas-cer",
+      "home": {
+        "name": "المصري",
+        "short": "MAS",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "سيراميكا كليوباترا",
+        "short": "CER",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-06",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد هيئة قناة السويس"
+    },
+    {
+      "id": "epl-14-bnk-eti",
+      "home": {
+        "name": "البنك الأهلي",
+        "short": "BNK",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "الاتحاد السكندري",
+        "short": "ETI",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-06",
+      "time": "20:00",
+      "league": "الدوري المصري",
+      "channel": "أون سبورت",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "الجولة 14 — استاد السلام"
+    },
+    {
+      "id": "sc-27-qf-srm-zed",
+      "home": {
+        "name": "سيراميكا كليوباترا",
+        "short": "SRM",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "زد",
+        "short": "ZED",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-13",
+      "time": "17:00",
+      "league": "كأس مصر",
+      "channel": "لم يحدد",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "دور الثمانية — ستاد المقاولون العرب — تعادل الوقت الأصلي يعني أشواط إضافية ثم ركلات ترجيح"
+    },
+    {
+      "id": "sc-27-sf-pyr-mas",
+      "home": {
+        "name": "بيراميدز",
+        "short": "PYR",
+        "color": "",
+        "logo": ""
+      },
+      "away": {
+        "name": "المصري",
+        "short": "MAS",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-20",
+      "time": "لم يحدد",
+      "league": "كأس السوبر المصري",
+      "channel": "لم يحدد",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "المباراة التمهيدية — استاد هيئة قناة السويس"
+    },
+    {
+      "id": "sc-27-final-zam-tbd",
+      "home": {
+        "name": "الزمالك",
+        "short": "ZAM",
+        "color": "#f2f2f2",
+        "logo": ""
+      },
+      "away": {
+        "name": "الفائز من بيراميدز والمصري",
+        "short": "TBD",
+        "color": "",
+        "logo": ""
+      },
+      "date": "2027-01-27",
+      "time": "لم يحدد",
+      "league": "كأس السوبر المصري",
+      "channel": "لم يحدد",
+      "status": "upcoming",
+      "score": "",
+      "stream": "",
+      "note": "النهائي — الدوحة"
+    }
+  ],
+  "favorites": [
+    {
+      "name": "الأهلي",
+      "short": "AHL",
+      "color": "#d21f26",
+      "logo": ""
+    },
+    {
+      "name": "الزمالك",
+      "short": "ZAM",
+      "color": "#f2f2f2",
+      "logo": ""
+    },
+    {
+      "name": "ريال مدريد",
+      "short": "RMA",
+      "color": "#febe10",
+      "logo": ""
+    }
+  ]
+}
